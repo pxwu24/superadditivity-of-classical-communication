@@ -51,7 +51,7 @@ flowchart LR
 In formulas,
 
 ```math
-\Phi_P(X)=\frac1k\sum_{i=1}^{k}U_i\,PXP\,U_i^{\dagger}+\operatorname{Tr}\bigl[(I-P)X\bigr]\,\frac{I_n}{n}.
+\Phi_P(X)=\frac1k\sum_{i=1}^{k}U_i\,PXP\,U_i^{\dagger}+\mathrm{Tr}\bigl[(I-P)X\bigr]\,\frac{I_n}{n}.
 ```
 
 The first term is the accepted branch, and the second term is the rejected branch. For a stabilizer code, the code test is the syndrome measurement: the input is accepted if all checks have the trivial outcome. [Channel](lean/SingleProjected.lean#L13) · [Minimum output entropy](lean/SingleProjected.lean#L85)
@@ -61,7 +61,7 @@ The first term is the accepted branch, and the second term is the rejected branc
 The **rate** of the code is the fraction of the physical dimension that it occupies:
 
 ```math
-r=\frac{\operatorname{rank}P}{n}.
+r=\frac{\mathrm{rank}\,P}{n}.
 ```
 
 It is a ratio of dimensions, not of numbers of qubits. The **Knill–Laflamme defect** of the code with respect to the errors is
