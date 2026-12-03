@@ -1,6 +1,6 @@
 # Lean proofs for *Constructive examples of superadditivity of classical communication via quantum error correcting codes*
 
-This directory contains the Lean 4 formalization of Peixue Wu’s manuscript of December 3, 2026. It covers the two theorems, the five lemmas, the proposition and the corollary of the manuscript.
+This directory contains the Lean 4 formalization of the paper "Constructive examples of superadditivity of classical communication via quantum error correcting codes". It covers the two theorems, the five lemmas, the proposition and the corollary of the manuscript.
 
 ## Nonadditivity from quantum error correction
 
