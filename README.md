@@ -1,11 +1,12 @@
 # Superadditivity of classical communication
-This repository provides Lean verification of the following arXiv papers, alongside Python codes for numerical calculations if needed.
+This repository provides Lean verification of the following papers, alongside Python codes for numerical calculations if needed.
 
 | Paper | Available files |
 | --- | --- |
 | arXiv:2607.15210 | [Lean proofs and Python certificates](./lean_arXiv_2607.15210/readme.md) |
 | arXiv:2608.25961 | [Lean proofs and Python certificates](reproduce_numerics.py) |
 | arXiv:2609.26743 | [Lean proofs and Python certificates](./lean_arXiv:2609.26743/README.md) |
+| Constructive examples of superadditivity of classical communication via quantum error correcting codes | [Lean proofs and result guide](./lean_qecc_superadditivity/README.md) |
 
 For arXiv:2609.26743, the Lean project formalizes all the results, including the Supplement and the main
 theorem of *Explicit channels with unbounded gains in classical communication

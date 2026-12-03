@@ -1,0 +1,287 @@
+Lean v4.35.0-rc3
+Mathlib c55e6e786f49471c72fbddbec5415808896aec1e
+
+AlgebraicCoordinates: 6 theorem declarations checked
+AlgebraicEntries: 19 theorem declarations checked
+AlgebraicFunctions: 10 theorem declarations checked
+AlgebraicNodes: 8 theorem declarations checked
+AlgebraicObjective: 6 theorem declarations checked
+AlgebraicPlan: 24 theorem declarations checked
+BlockEnsembles: 17 theorem declarations checked
+BlockRates: 10 theorem declarations checked
+CapacityCertificate: 1 theorem declarations checked
+ChannelBridge: 6 theorem declarations checked
+CircuitDesign: 4 theorem declarations checked
+ColumnLawAngles: 24 theorem declarations checked
+ColumnLawBits: 6 theorem declarations checked
+ColumnLawCircuitWord: 14 theorem declarations checked
+ColumnLawDirection: 18 theorem declarations checked
+ColumnLawFull: 14 theorem declarations checked
+ColumnLawHaar: 4 theorem declarations checked
+ColumnLawIsometry: 14 theorem declarations checked
+ColumnLawLayer: 16 theorem declarations checked
+ColumnLawLift: 15 theorem declarations checked
+ColumnLawPolar: 22 theorem declarations checked
+ColumnLawProbability: 10 theorem declarations checked
+ColumnLawProduct: 6 theorem declarations checked
+ColumnLawRecursion: 19 theorem declarations checked
+ColumnLawSample: 8 theorem declarations checked
+ColumnLawSections: 16 theorem declarations checked
+ColumnLawSigned: 13 theorem declarations checked
+ColumnLawSplit: 28 theorem declarations checked
+ColumnLawStandard: 5 theorem declarations checked
+ColumnLawSweep: 14 theorem declarations checked
+ColumnLawWord: 24 theorem declarations checked
+Construction: 24 theorem declarations checked
+ConstructionAngular: 2 theorem declarations checked
+ConstructionCap: 3 theorem declarations checked
+ConstructionCode: 12 theorem declarations checked
+ConstructionColumnBlocks: 2 theorem declarations checked
+ConstructionFejer: 38 theorem declarations checked
+ConstructionGaussianCap: 4 theorem declarations checked
+ConstructionHaarExtension: 5 theorem declarations checked
+ConstructionPhases: 4 theorem declarations checked
+ConstructionPolynomial: 12 theorem declarations checked
+ConstructionProbability: 4 theorem declarations checked
+ConstructionQuadrature: 16 theorem declarations checked
+ConstructionRotations: 3 theorem declarations checked
+ConstructionSigns: 5 theorem declarations checked
+ConstructionSpectrum: 3 theorem declarations checked
+ConstructionUnitaryOrbit: 16 theorem declarations checked
+DecemberThree: 4 theorem declarations checked
+DesignMatrices: 12 theorem declarations checked
+Detector: 3 theorem declarations checked
+DetectorBorel: 3 theorem declarations checked
+DetectorCapLaw: 2 theorem declarations checked
+DetectorConditional: 12 theorem declarations checked
+DetectorEigen: 3 theorem declarations checked
+DetectorGaussian: 6 theorem declarations checked
+DetectorInstance: 2 theorem declarations checked
+DetectorJensen: 4 theorem declarations checked
+DetectorObjective: 22 theorem declarations checked
+DetectorOperator: 19 theorem declarations checked
+DetectorPhysical: 7 theorem declarations checked
+DetectorPolar: 2 theorem declarations checked
+DetectorRandom: 17 theorem declarations checked
+DetectorSpace: 12 theorem declarations checked
+DetectorSpectrum: 4 theorem declarations checked
+DetectorSphereCap: 5 theorem declarations checked
+DetectorWeightBound: 6 theorem declarations checked
+DressedWords: 15 theorem declarations checked
+EncodedWitness: 8 theorem declarations checked
+EntryEvaluation: 12 theorem declarations checked
+ExactComparisons: 3 theorem declarations checked
+ExplicitObjective: 23 theorem declarations checked
+Extension: 20 theorem declarations checked
+FlagBases: 9 theorem declarations checked
+FlagBlocks: 12 theorem declarations checked
+FlagCapacity: 1 theorem declarations checked
+FlagEndpoints: 2 theorem declarations checked
+FlagRateComparison: 1 theorem declarations checked
+FlagTensor: 8 theorem declarations checked
+FlagTensorOutput: 3 theorem declarations checked
+FullSelection: 8 theorem declarations checked
+GateDigitDistribution: 7 theorem declarations checked
+GateDigitFormula: 3 theorem declarations checked
+GateLayerCoordinate: 4 theorem declarations checked
+GateLayerDesign: 5 theorem declarations checked
+GateLayerDistribution: 6 theorem declarations checked
+GateLayerMoments: 3 theorem declarations checked
+GateLayerSections: 7 theorem declarations checked
+GateLayerState: 6 theorem declarations checked
+GateLayerTest: 4 theorem declarations checked
+GateLocalMeasures: 2 theorem declarations checked
+GateLocalRules: 8 theorem declarations checked
+GateLocalSections: 4 theorem declarations checked
+GatePhysicalDistribution: 3 theorem declarations checked
+GateQuadrature: 8 theorem declarations checked
+GateSandwich: 1 theorem declarations checked
+GateSections: 8 theorem declarations checked
+GateSignsIntegral: 2 theorem declarations checked
+GateTwoBlocks: 3 theorem declarations checked
+Gaussian: 11 theorem declarations checked
+HaarBudget: 11 theorem declarations checked
+HaarTrace: 6 theorem declarations checked
+HaarTraceAverage: 4 theorem declarations checked
+LabelGap: 5 theorem declarations checked
+LabelHolevo: 13 theorem declarations checked
+Letter: 19 theorem declarations checked
+ListsHybrid: 6 theorem declarations checked
+ListsMoments: 11 theorem declarations checked
+ListsPhysicalMoments: 7 theorem declarations checked
+ListsProduct: 1 theorem declarations checked
+ListsSelection: 13 theorem declarations checked
+ListsSignedMoment: 7 theorem declarations checked
+ListsWordEntries: 11 theorem declarations checked
+MatrixExtension: 8 theorem declarations checked
+MeanArray: 8 theorem declarations checked
+MeanAssembly: 2 theorem declarations checked
+MeanBudget: 3 theorem declarations checked
+MeanComparison: 2 theorem declarations checked
+MeanContinuity: 3 theorem declarations checked
+MeanDimension: 10 theorem declarations checked
+MeanForm: 2 theorem declarations checked
+MeanGaussian: 19 theorem declarations checked
+MeanGeometry: 6 theorem declarations checked
+MeanHaar: 8 theorem declarations checked
+MeanIntegration: 4 theorem declarations checked
+MeanJensen: 3 theorem declarations checked
+MeanLaw: 10 theorem declarations checked
+MeanMoment: 4 theorem declarations checked
+MeanOrbit: 15 theorem declarations checked
+MeanProduct: 6 theorem declarations checked
+MeanRadius: 8 theorem declarations checked
+MeanResult: 3 theorem declarations checked
+MeanScaled: 2 theorem declarations checked
+MeanTrace: 7 theorem declarations checked
+MultiCubature: 3 theorem declarations checked
+Numbers: 16 theorem declarations checked
+ObjectivePolynomial: 11 theorem declarations checked
+OneUse: 12 theorem declarations checked
+OpenWitness: 2 theorem declarations checked
+OperationalBound: 3 theorem declarations checked
+OperationalChannel: 8 theorem declarations checked
+OperationalChannelCapacity: 3 theorem declarations checked
+OperationalChannelWord: 9 theorem declarations checked
+OperationalDimension: 3 theorem declarations checked
+OperationalDirect: 2 theorem declarations checked
+OperationalEntropy: 1 theorem declarations checked
+OperationalEntropyEnsembleTypes: 6 theorem declarations checked
+OperationalEntropyEnsembles: 2 theorem declarations checked
+OperationalEntropyState: 16 theorem declarations checked
+OperationalMeasurement: 1 theorem declarations checked
+OperationalPhysical: 21 theorem declarations checked
+OrderedGates: 15 theorem declarations checked
+OrderedPhysical: 5 theorem declarations checked
+PairHolevo: 9 theorem declarations checked
+Pauli: 16 theorem declarations checked
+PauliHolevo: 6 theorem declarations checked
+PhysicalCapacity: 12 theorem declarations checked
+PhysicalHolevo: 11 theorem declarations checked
+PhysicalKraus: 5 theorem declarations checked
+PhysicalProducts: 5 theorem declarations checked
+PlanArray: 9 theorem declarations checked
+PlanComposition: 8 theorem declarations checked
+PlanDistribution: 12 theorem declarations checked
+PlanProductLaw: 16 theorem declarations checked
+PlanRegroup: 2 theorem declarations checked
+Radial: 9 theorem declarations checked
+RandomChannel: 1 theorem declarations checked
+RandomWitness: 4 theorem declarations checked
+RealAdapter: 19 theorem declarations checked
+RealAverage: 10 theorem declarations checked
+RealChannel: 2 theorem declarations checked
+RealCircuit: 9 theorem declarations checked
+RealCompression: 9 theorem declarations checked
+RealExample: 10 theorem declarations checked
+RealNorm: 8 theorem declarations checked
+RealSquare: 4 theorem declarations checked
+RealStabilizer: 9 theorem declarations checked
+Realification: 16 theorem declarations checked
+Regularization: 2 theorem declarations checked
+Sharp: 15 theorem declarations checked
+SharpComparison: 1 theorem declarations checked
+Single: 11 theorem declarations checked
+SingleChannel: 17 theorem declarations checked
+SingleDefect: 2 theorem declarations checked
+SingleDual: 17 theorem declarations checked
+SingleGram: 3 theorem declarations checked
+SingleHamming: 9 theorem declarations checked
+SingleOrthogonal: 4 theorem declarations checked
+SingleProjected: 9 theorem declarations checked
+SphereAlgebraic: 6 theorem declarations checked
+SphereCoordinateBases: 21 theorem declarations checked
+SphereFactor: 12 theorem declarations checked
+SphereMomentFormula: 13 theorem declarations checked
+SpherePolynomial: 5 theorem declarations checked
+SphereScalar: 7 theorem declarations checked
+SyndromeBound: 11 theorem declarations checked
+Tensor: 21 theorem declarations checked
+TensorChannel: 28 theorem declarations checked
+TensorLabel: 21 theorem declarations checked
+TensorLabelMinimum: 13 theorem declarations checked
+TensorLabelMixed: 9 theorem declarations checked
+TensorLabelOutput: 8 theorem declarations checked
+TensorLabelWitness: 19 theorem declarations checked
+TensorMinimum: 12 theorem declarations checked
+TensorMixing: 6 theorem declarations checked
+TensorOrder: 15 theorem declarations checked
+TensorReal: 2 theorem declarations checked
+TensorWitness: 21 theorem declarations checked
+TwoCapacityRates: 4 theorem declarations checked
+WordCapacity: 4 theorem declarations checked
+WordEndpoints: 9 theorem declarations checked
+WordKraus: 8 theorem declarations checked
+WordRates: 5 theorem declarations checked
+Checked transitive axioms of 1896 theorem declarations in 212 project modules. Only propext, Classical.choice and Quot.sound permitted.
+
+'QECPaper.every_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QECPaper.theorem_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QECPaper.fifty_qubit_conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'QECPaper.fifty_qubit_real_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'QECReal.explicit_square_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'QECC.LabelOutput.label_minimum_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QECC.LabelOutput.label_product_minimum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'QECVerification.fixed_measurement_success' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'QECShor.FlagTensor.paired_extension_chi' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'QECShor.FlagTensor.physical_two_letter_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QECShor.FlagTensor.physical_rate_of_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'QECC.Construction.actual_objective_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+
+
+'QECDetector.below_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QECDetector.square_gap_of_below_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'QECMean.haar_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QECMean.exists_small_objective' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'QECPaper.random_physical_channel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QECPaper.exists_physical_channel' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'QECDetector.actual_success_sublevel' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'QECPaper.december3_deterministic_channel' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'QECC.LabelOutput.label_two_letter_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'QECPaper.december3_regularized_rates' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'QECShor.FlagTensor.data_regularized_from_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QECShor.FlagTensor.label_regularized_from_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'QECC.Algebraic.objective_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'QECC.Algebraic.december3_algebraic_comparisons' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'QECC.Operational.achievable_bdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'QECOperational.block_rate_le_coding_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'QECPaper.december3_operational_coding' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Upstream operational coding theorem.
+'QIT.Channel.hsw_regularizedHolevoInformation_direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Identical per-module counts were obtained through the project's Lake environment.
+
+Kernel replay using leanchecker. Each listed invocation returned exit code 0.
+replaying Letter
+replaying RealSquare
+replaying RealChannel
+replaying SyndromeBound
+replaying Detector
+replaying MeanResult
+replaying RandomWitness
+replaying DecemberThree
+replaying PhysicalCapacity
+replaying ExactComparisons
+replaying OperationalChannelCapacity
+replaying OperationalPhysical
