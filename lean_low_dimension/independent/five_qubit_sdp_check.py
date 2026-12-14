@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 five_qubit_sdp_check.py -- independent floating point solution of the dual semidefinite program behind the SDP
-bound (Lemma 1) of the Letter "Low dimensional constructions to superadditivity of classical communication".
+bound (Lemma 1) of the Letter "Low dimensional constructions to superadditivity of classical communication over quantum channels".
 
 Lemma 1 states that the semidefinite program (SDP)
 
@@ -12,9 +12,9 @@ and Gamma is the partial transposition of the first tensor factor.  In particula
 for every unit vector x, where g(sigma) = 10.3384 Tr sigma^2 - 18.289 Tr sigma^3 + 17.5592 Tr sigma^4
 - 6.5336 Tr sigma^5.  The proof is a feasible point of the dual SDP: an operator Y >= 0 on V (x) Sym^4 V with
 M + Gamma^*(Y) <= 2.269711.  By the symmetry under the Weyl displacements one can take Y = 1 (x) C/5, and the
-operator inequality splits into 625 sectors (the reduced dual SDP of the Supplemental Material).  The Letter
-supplies such a dual solution with dyadic rational entries and bounds for all rounding errors (directory
-"verification").  This program does NOT read that solution.  It was written independently and
+operator inequality splits into 625 sectors (the reduced dual SDP of the Supplemental Material).  The programs in
+"verification" generate dyadic factors and check them with explicit rounding bounds. The repository
+does not include precomputed factors. This independent floating-point calculation
 
   1. builds the blocks M_nu of the moment operator on the 625 sectors from the gates;
   2. solves the reduced dual SDP approximately: it searches for a matrix C >= 0 with the relaxed reflection

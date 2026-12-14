@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """
 five_qubit_checks.py -- independent checks for the Letter
-"Low dimensional constructions to superadditivity of classical communication".
+"Low dimensional constructions to superadditivity of classical communication over quantum channels".
 
 These checks were written independently of the verification programs that accompany the Letter
-(directory "verification"); they do not read the dual solution cycles.npz.
+(directory "verification"). They run without any dual witness arrays.
 
 Part A: exact arithmetic (integers and rational numbers only)
         A1 the gate J with entries in Z[omega], omega = exp(2 pi i/5): Table 1 of the Supplemental Material (the six
@@ -27,7 +27,7 @@ Part B: floating point tests of the structural statements
         B5 two copies: the unitary V_c, decoding by separate measurements, surviving observables, preparation from
            Bell pairs, the ordinary maximally entangled input;
         B6 symmetry reduction of the SDP: sectors and their dimensions, the inclusion on a sector, the partial
-           transpose, the action of the displacements on the cut (invariant dual operators, Lemma 9), and the
+           transpose, the action of the displacements on the cut (invariant dual operators, Lemma 8), and the
            vanishing of the blocks of the dual term between different sectors;
         B7 the SDP relaxation (Proposition 2) on small examples: the operator F of a random code, strict
            feasibility (Slater's condition), the symmetry identity, and the de Finetti estimate of the
@@ -599,7 +599,7 @@ def part_B6(rng):
     good = True
     for a, b in [((0, 0), (0, 0)), ((1, 0), (0, 2)), ((2, 3), (4, 1)), ((0, 0), (1, 2))]:
         Pm, basis = iota(a, b); good &= np.allclose(Pm.conj().T @ Pm, np.eye(Pm.shape[1]))
-    check("Lemma (inclusion): P_nu is an isometry (four sectors)", good)
+    check("Lemma 7: P_nu is an isometry (four sectors)", good)
     a, b = (1, 0), (0, 2); Pm, basis = iota(a, b); good = True
     for col in (0, 7, 100, 189):
         al, st = basis[col]; vec = defaultdict(complex); exp = defaultdict(complex)
@@ -612,7 +612,7 @@ def part_B6(rng):
             for bi in np.nonzero(Pm[:, col])[0]:
                 exp[(r, shift(cent[bi], mean))] += OM**((b[0]*pts[r][0] + b[1]*pts[r][1]) % 5)/5*Pm[bi, col]
         good &= all(abs(vec[k] - exp[k]) < 1e-12 for k in set(vec) | set(exp))
-    check("Lemma (inclusion): iota Z_nu = Omega_nu (x) P_nu (direct expansion of four basis vectors)", good)
+    check("Lemma 7: iota Z_nu = Omega_nu (x) P_nu (direct expansion of four basis vectors)", good)
     def Lnu(a, b):
         M = np.zeros((25, 25), complex)
         for d in range(25):
@@ -628,7 +628,7 @@ def part_B6(rng):
         mu = (HALF*(pts[x1][0] + pts[c][0]) % 5, HALF*(pts[x1][1] + pts[c][1]) % 5); d = ((pts[x1][0] - pts[c][0]) % 5, (pts[x1][1] - pts[c][1]) % 5)
         return 25*(5*mu[0] + mu[1]) + 5*d[0] + d[1]
     perm = np.array([coord(x1, c) for x1 in range(25) for c in range(25)]); Vp = np.zeros((625, 625)); Vp[perm, np.arange(625)] = 1
-    check("Lemma (blocks): the partial transpose of the projection onto Omega_nu is (1/5) 1 (x) L_nu", np.allclose(Vp @ PT @ Vp.T, np.kron(np.eye(25), Lnu(a, b))/5))
+    check("Lemma 8: the partial transpose of the projection onto Omega_nu is (1/5) 1 (x) L_nu", np.allclose(Vp @ PT @ Vp.T, np.kron(np.eye(25), Lnu(a, b))/5))
     # blocks of the dual term between different sectors: the partial trace over mu of (|Omega_nu><Omega_nu'|)^{T_1} vanishes
     def Omat(a, b):
         M = np.zeros((25, 25), complex)
@@ -641,7 +641,7 @@ def part_B6(rng):
             red = np.einsum('mdme->de', PT2[np.ix_(inv, inv)].reshape(25, 25, 25, 25))
             if (a2, b2) == (a, b): same = red
             else: worst = max(worst, np.abs(red).max())
-    check("Lemma 9: the partial trace over mu of (|Omega_nu><Omega_nu'|)^{T_1} is 5 L_nu for nu' = nu and zero for the 624 other sectors",
+    check("Lemma 8: the partial trace over mu of (|Omega_nu><Omega_nu'|)^{T_1} is 5 L_nu for nu' = nu and zero for the 624 other sectors",
           np.allclose(same, 5*Lnu(a, b)) and worst < 1e-12, f"largest entry for nu' != nu: {worst:.1e}")
     # the displacements on the cut: conj(D) (x) D^{(x)4} = T (x) 1 (x) 1 with T|mu> = omega^{-2 p.mu - p.q}|mu+q>   (exact, integers mod 5)
     def cut_coordinates(x1, th):
@@ -660,7 +660,7 @@ def part_B6(rng):
                 mu2, d2, w2 = cut_coordinates(x1n, shift(th, q))
                 good &= (mu2 == ((mu[0] + q[0]) % 5, (mu[1] + q[1]) % 5) and d2 == d and w2 == w
                          and (e - (-2*(pp[0]*mu[0] + pp[1]*mu[1]) - (pp[0]*q[0] + pp[1]*q[1]))) % 5 == 0)
-    check("Lemma 9: conj(D_gamma) (x) D_gamma^{(x)4} shifts mu by q with the phase omega^{-2p.mu - p.q} and fixes d and the centered multiset (625 displacements, 12 basis vectors)", good)
+    check("Lemma 8: conj(D_gamma) (x) D_gamma^{(x)4} shifts mu by q with the phase omega^{-2p.mu - p.q} and fixes d and the centered multiset (625 displacements, 12 basis vectors)", good)
     S = np.array([[3, 2], [4, 3]])
     check("the matrix of J on Weyl labels has determinant one and order six", round(np.linalg.det(S)) % 5 == 1 and
           (np.linalg.matrix_power(S, 6) % 5 == np.eye(2)).all() and (np.linalg.matrix_power(S, 3) % 5 == 4*np.eye(2)).all())
