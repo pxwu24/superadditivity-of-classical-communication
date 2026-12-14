@@ -4,10 +4,10 @@ The [paper’s proof guide](../README.md) links the numbered results to their de
 
 ## Reproduce the check
 
-With [Elan](https://github.com/leanprover/elan) installed, run these commands from the repository root. On Windows, you can also download the repository ZIP, extract only `lean_qecc_superadditivity` to a short path, and run the last three commands from its `lean` directory.
+With [Elan](https://github.com/leanprover/elan) installed, run these commands from the repository root. On Windows, you can also download the repository ZIP, extract only `lean_arXiv_2612.06131` to a short path, and run the last three commands from its `lean` directory.
 
 ```sh
-cd lean_qecc_superadditivity/lean
+cd lean_arXiv_2612.06131/lean
 lake exe cache get
 lake build
 lake env lean QECCVerification.lean
