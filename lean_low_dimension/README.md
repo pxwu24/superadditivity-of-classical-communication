@@ -1,6 +1,6 @@
 # Low dimensional constructions to superadditivity of classical communication over quantum channels
 
-**Hao-Chung Cheng · Benjamin Lovitz · Peixue Wu**
+**Hao-Chung Cheng · Benjamin Lovitz · Peixue Wu** · [arXiv:2612.22733](https://arxiv.org/abs/2612.22733) [quant-ph]
 
 **How small can a quantum channel be if entangling its inputs increases the rate of classical communication?** [Hastings](https://arxiv.org/abs/0809.3972) showed in 2009 that a random channel construction can exhibit this effect. For years it remained unclear whether the effect could occur with just a few input qubits. An [earlier code construction](../lean_arXiv_2612.06131/README.md) gave a violation of minimum output entropy additivity on 50 qubits.
 
